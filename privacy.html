@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · Novel Notes</title>
+  <meta name="description" content="What Novel Notes keeps, sends and deletes.">
+  <link rel="alternate" hreflang="fr" href="confidentialite.html">
+  <style>
+    :root { color-scheme: light dark; --bg: #F2F2F4; --card: #FFFFFF; --text: #111114; --muted: #5C5C66; --line: #DEDEE3; --accent: #1D4ED8; --todo: #FFE9A8; --on-todo: #3A2B00; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #000000; --card: #16161A; --text: #F5F5F7; --muted: #A0A0AB; --line: #2C2C33; --accent: #8FB0FF; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-text-size-adjust: 100%; }
+    main { max-width: 680px; margin: 0 auto; padding: 40px 20px 72px; }
+    h1, h2 { font-family: Literata, ui-serif, Georgia, serif; font-weight: 600; line-height: 1.25; text-wrap: balance; }
+    h1 { font-size: 34px; margin: 24px 0 8px; }
+    h2 { font-size: 22px; margin: 40px 0 8px; }
+    p, ul { margin: 0 0 12px; }
+    ul { padding-inline-start: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+    .muted { color: var(--muted); }
+    .top { display: flex; justify-content: space-between; gap: 16px; }
+    .top a { display: inline-block; padding: 10px 0; }
+    .summary { background: var(--card); border-radius: 20px; padding: 20px; margin: 24px 0 0; }
+    .summary > :last-child { margin-bottom: 0; }
+    dl { margin: 0; background: var(--card); border-radius: 20px; padding: 4px 20px; }
+    dl > div { padding: 14px 0; }
+    dl > div + div { border-top: 1px solid var(--line); }
+    dt { font-weight: 600; }
+    dd { margin: 2px 0 0; }
+    .after { margin-top: 16px; }
+    mark { background: var(--todo); color: var(--on-todo); padding: 1px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+<main>
+  <nav class="top"><a href="./">Novel Notes</a><a href="confidentialite.html" lang="fr" hreflang="fr">Français</a></nav>
+  <h1>Privacy policy</h1>
+  <p class="muted">Novel Notes app, on phone and on the web (<a href="https://novel-notes.fr">novel-notes.fr</a>). Effective 14 December 2026.</p>
+  <div class="summary">
+    <p>Your notes stay on your device, unless you turn on the vault or ask for an online action such as Novel AI or a translation.</p>
+    <p>The app asks for no account or email. It has no ads or tracking tools, and we do not sell any data.</p>
+  </div>
+
+  <h2>Who is responsible</h2>
+  <p>The data controller is Gustave Ambendzet, Bordeaux, France. For any question or request, write to <a href="mailto:novelnotes.contact@gmail.com">novelnotes.contact@gmail.com</a>.</p>
+
+  <h2>What stays on your device</h2>
+  <p><strong>On a phone</strong>, the title and text of your notes are encrypted. The key is kept in the system’s secure storage. The app does not encrypt your Planning, collection names, first name, settings, scanned photos or voice recordings.</p>
+  <p><strong>On the web</strong>, your notes are kept in your browser, along with the key needed to read them. Anyone using this browser can therefore access them. If you clear the site’s data, your notes disappear from this browser.</p>
+  <p>Locking the app or a note stops it from being displayed. It does not add encryption. Reminders are scheduled on your phone and do not go through our server.</p>
+
+  <h2>The secure vault</h2>
+  <p>The vault is optional. It backs up your notes, first name, settings and collection names. They are encrypted on your device before they leave for our server, hosted by Supabase in the Paris region. We cannot read them or recover your 24-word phrase.</p>
+  <p>The server sees how many notes you have, their IDs, sizes and dates, and the anonymous ID of each device linked to the vault.</p>
+  <p>Your Planning and voice recordings are not included, nor are photos scanned on a phone. Photos scanned on the web are part of the note and are backed up with it, encrypted.</p>
+
+  <h2>Online services</h2>
+  <p>Novel AI, translation and suggestions while typing send nothing until you agree. You can withdraw your agreement at any time in Profile, Privacy.</p>
+  <dl>
+    <div><dt>Novel AI</dt><dd>Your note or the selected passage goes through our server at Supabase, then to Anthropic, OpenRouter or OpenAI. Our server does not keep your text, only your number of actions per day, linked to your anonymous ID.</dd></div>
+    <div><dt>Translation</dt><dd>The text to translate is sent to MyMemory.</dd></div>
+    <div><dt>Wikipedia</dt><dd>Searches you start are sent to Wikipedia. If you accept suggestions, what you type in the search is also sent as you go.</dd></div>
+    <div><dt>Definitions of English words</dt><dd>If the app is in English and you agree, a word searched on its own is sent to dictionaryapi.dev.</dd></div>
+    <div><dt>Web search</dt><dd>It opens the engine you chose, with your search: Google, DuckDuckGo, Qwant, Ecosia, Bing, Brave Search or Startpage.</dd></div>
+    <div><dt>Text from an image</dt><dd>The image is read on your device and is not sent. Only the reading engine is downloaded, from jsDelivr.</dd></div>
+    <div><dt>Website</dt><dd>The web version, at novel-notes.fr, is hosted by GitHub Pages. GitHub records your IP address for security reasons. Your notes are not sent to it.</dd></div>
+    <div><dt>Protection against bots</dt><dd>Before creating your anonymous ID, the app may use Cloudflare Turnstile. Cloudflare then receives your IP address and information about your browser or phone.</dd></div>
+  </dl>
+  <p class="after">Like any online service, each of them receives your IP address when the app contacts it directly. Some may process data outside the European Union, notably in the United States. We do not control what they keep: their own policies apply.</p>
+
+  <h2>The anonymous ID</h2>
+  <p>The first time you use Novel AI or the vault, our server creates a random ID. It is not linked to your name or email. It is used to count Novel AI actions and to protect access to the vault. Supabase may also record your IP address in its technical logs.</p>
+
+  <h2>Why we use this data</h2>
+  <ul>
+    <li>To provide what you ask for: the vault and searches.</li>
+    <li>With your consent: Novel AI, translation, suggestions and definitions.</li>
+    <li>For our legitimate interest in preventing abuse: the number of actions per day and protection against bots.</li>
+  </ul>
+
+  <h2>How long</h2>
+  <ul>
+    <li><strong>On your device:</strong> until you delete your notes, the app or the site’s data.</li>
+    <li><strong>Vault:</strong> until you delete it. The content of a permanently deleted note is erased from the server. Its ID and deletion date stay there, to inform your other devices, until the vault is deleted.</li>
+    <li><strong>Anonymous ID and number of Novel AI actions:</strong> they are not erased automatically for now.</li>
+  </ul>
+
+  <h2>Deleting your data and using your rights</h2>
+  <p>To erase your vault and all its data from the server, open Profile, then “Delete my cloud vault”. It is immediate and permanent. Notes already on your devices stay there. This button does not erase your anonymous ID.</p>
+  <p>You can ask to access, correct, erase or receive a copy of your data, and object to or restrict its use, by writing to the address above. As we do not know who you are, we may need information to find your anonymous ID. You can also lodge a complaint with your data protection authority, in France the <a href="https://www.cnil.fr/en">CNIL</a>.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, we will update this page and its date.</p>
+</main>
+</body>
+</html>

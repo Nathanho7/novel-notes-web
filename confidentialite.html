@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politique de confidentialité · Novel Notes</title>
+  <meta name="description" content="Ce que Novel Notes garde, envoie et efface.">
+  <link rel="alternate" hreflang="en" href="privacy.html">
+  <style>
+    :root { color-scheme: light dark; --bg: #F2F2F4; --card: #FFFFFF; --text: #111114; --muted: #5C5C66; --line: #DEDEE3; --accent: #1D4ED8; --todo: #FFE9A8; --on-todo: #3A2B00; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #000000; --card: #16161A; --text: #F5F5F7; --muted: #A0A0AB; --line: #2C2C33; --accent: #8FB0FF; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-text-size-adjust: 100%; }
+    main { max-width: 680px; margin: 0 auto; padding: 40px 20px 72px; }
+    h1, h2 { font-family: Literata, ui-serif, Georgia, serif; font-weight: 600; line-height: 1.25; text-wrap: balance; }
+    h1 { font-size: 34px; margin: 24px 0 8px; }
+    h2 { font-size: 22px; margin: 40px 0 8px; }
+    p, ul { margin: 0 0 12px; }
+    ul { padding-inline-start: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+    .muted { color: var(--muted); }
+    .top { display: flex; justify-content: space-between; gap: 16px; }
+    .top a { display: inline-block; padding: 10px 0; }
+    .summary { background: var(--card); border-radius: 20px; padding: 20px; margin: 24px 0 0; }
+    .summary > :last-child { margin-bottom: 0; }
+    dl { margin: 0; background: var(--card); border-radius: 20px; padding: 4px 20px; }
+    dl > div { padding: 14px 0; }
+    dl > div + div { border-top: 1px solid var(--line); }
+    dt { font-weight: 600; }
+    dd { margin: 2px 0 0; }
+    .after { margin-top: 16px; }
+    mark { background: var(--todo); color: var(--on-todo); padding: 1px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+<main>
+  <nav class="top"><a href="./">Novel Notes</a><a href="privacy.html" lang="en" hreflang="en">English</a></nav>
+  <h1>Politique de confidentialité</h1>
+  <p class="muted">Application Novel Notes, sur téléphone et sur le web (<a href="https://novel-notes.fr">novel-notes.fr</a>). En vigueur le 14 décembre 2026.</p>
+  <div class="summary">
+    <p>Tes notes restent sur ton appareil, sauf si tu actives le coffre, ou si tu demandes une action en ligne comme Novel AI ou une traduction.</p>
+    <p>L’app ne demande ni compte ni e-mail. Elle ne contient ni publicité ni outil de suivi, et nous ne vendons aucune donnée.</p>
+  </div>
+
+  <h2>Qui est responsable</h2>
+  <p>Le responsable du traitement est Gustave Ambendzet, Bordeaux, France. Pour toute question ou demande, écris à <a href="mailto:novelnotes.contact@gmail.com">novelnotes.contact@gmail.com</a>.</p>
+
+  <h2>Ce qui reste sur ton appareil</h2>
+  <p><strong>Sur téléphone</strong>, le titre et le texte de tes notes sont chiffrés. La clé est gardée dans l’espace sécurisé du système. L’app ne chiffre pas ton Planning, les noms de tes collections, ton prénom, tes réglages, tes photos scannées ni tes enregistrements vocaux.</p>
+  <p><strong>Sur le web</strong>, tes notes sont gardées dans ton navigateur, avec la clé qui permet de les lire. Une personne qui utilise ce navigateur peut donc y accéder. Si tu effaces les données du site, tes notes disparaissent de ce navigateur.</p>
+  <p>Verrouiller l’app ou une note empêche de l’afficher. Cela n’ajoute pas de chiffrement. Les rappels sont programmés sur ton téléphone, sans passer par notre serveur.</p>
+
+  <h2>Le coffre sécurisé</h2>
+  <p>Le coffre est facultatif. Il sauvegarde tes notes, ton prénom, tes réglages et les noms de tes collections. Ils sont chiffrés sur ton appareil avant de partir vers notre serveur, hébergé chez Supabase dans la région de Paris. Nous ne pouvons pas les lire, ni retrouver ta phrase de 24 mots.</p>
+  <p>Le serveur voit le nombre de notes, leur identifiant, leur taille, leurs dates, et l’identifiant anonyme des appareils reliés au coffre.</p>
+  <p>Ton Planning et tes enregistrements vocaux n’y vont pas, ni les photos scannées sur téléphone. Les photos scannées sur le web font partie de la note et sont sauvegardées avec elle, chiffrées.</p>
+
+  <h2>Les services en ligne</h2>
+  <p>Novel AI, la traduction et les suggestions pendant la frappe n’envoient rien avant ton accord. Tu peux le retirer à tout moment dans Profil, Confidentialité.</p>
+  <dl>
+    <div><dt>Novel AI</dt><dd>Ta note ou le passage sélectionné passe par notre serveur chez Supabase, puis part chez Anthropic, OpenRouter ou OpenAI. Notre serveur ne garde pas ton texte, seulement ton nombre d’actions par jour, lié à ton identifiant anonyme.</dd></div>
+    <div><dt>Traduction</dt><dd>Le texte à traduire part chez MyMemory.</dd></div>
+    <div><dt>Wikipédia</dt><dd>Les recherches que tu lances partent chez Wikipédia. Si tu acceptes les suggestions, ce que tu tapes dans la recherche part aussi, au fur et à mesure.</dd></div>
+    <div><dt>Définitions de mots anglais</dt><dd>Si l’app est en anglais et si tu l’acceptes, un mot cherché seul part chez dictionaryapi.dev.</dd></div>
+    <div><dt>Recherche Web</dt><dd>Elle ouvre le moteur que tu as choisi, avec ta recherche : Google, DuckDuckGo, Qwant, Ecosia, Bing, Brave Search ou Startpage.</dd></div>
+    <div><dt>Texte d’une image</dt><dd>L’image est lue sur ton appareil et n’est pas envoyée. Seul le moteur de lecture est téléchargé, depuis jsDelivr.</dd></div>
+    <div><dt>Site web</dt><dd>La version web, sur novel-notes.fr, est hébergée par GitHub Pages. GitHub enregistre ton adresse IP pour des raisons de sécurité. Tes notes ne lui sont pas envoyées.</dd></div>
+    <div><dt>Protection contre les robots</dt><dd>Avant de créer ton identifiant anonyme, l’app peut utiliser Cloudflare Turnstile. Cloudflare reçoit alors ton adresse IP et des informations sur ton navigateur ou ton téléphone.</dd></div>
+  </dl>
+  <p class="after">Comme tout service en ligne, chacun d’eux reçoit ton adresse IP quand l’app le contacte directement. Certains peuvent traiter des données hors de l’Union européenne, notamment aux États-Unis. Nous ne contrôlons pas ce qu’ils conservent : leurs propres politiques s’appliquent.</p>
+
+  <h2>L’identifiant anonyme</h2>
+  <p>Au premier usage de Novel AI ou du coffre, notre serveur crée un identifiant au hasard. Il n’est lié ni à ton nom ni à ton e-mail. Il sert à compter les actions de Novel AI et à protéger l’accès au coffre. Supabase peut aussi enregistrer ton adresse IP dans ses journaux techniques.</p>
+
+  <h2>Pourquoi nous utilisons ces données</h2>
+  <ul>
+    <li>Pour fournir ce que tu demandes : le coffre et les recherches.</li>
+    <li>Avec ton accord : Novel AI, la traduction, les suggestions et les définitions.</li>
+    <li>Dans notre intérêt légitime à éviter les abus : le nombre d’actions par jour et la protection contre les robots.</li>
+  </ul>
+
+  <h2>Combien de temps</h2>
+  <ul>
+    <li><strong>Sur ton appareil :</strong> jusqu’à ce que tu effaces tes notes, l’app ou les données du site.</li>
+    <li><strong>Coffre :</strong> jusqu’à ce que tu le supprimes. Le contenu d’une note supprimée définitivement est effacé du serveur. Son identifiant et sa date de suppression y restent, pour prévenir tes autres appareils, jusqu’à la suppression du coffre.</li>
+    <li><strong>Identifiant anonyme et nombre d’actions Novel AI :</strong> ils ne sont pas effacés automatiquement pour l’instant.</li>
+  </ul>
+
+  <h2>Supprimer tes données et exercer tes droits</h2>
+  <p>Pour effacer du serveur ton coffre et toutes ses données, ouvre Profil, puis « Supprimer mon coffre cloud ». C’est immédiat et définitif. Les notes déjà sur tes appareils y restent. Ton identifiant anonyme n’est pas effacé par ce bouton.</p>
+  <p>Tu peux demander l’accès à tes données, leur correction, leur effacement ou leur copie, et t’opposer à leur usage ou le faire limiter, en écrivant à l’adresse ci-dessus. Comme nous ne connaissons pas ton identité, nous pouvons avoir besoin d’informations pour retrouver ton identifiant anonyme. Tu peux aussi déposer une réclamation auprès de la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.</p>
+
+  <h2>Changements</h2>
+  <p>Si cette politique change, nous mettrons à jour cette page et sa date.</p>
+</main>
+</body>
+</html>
